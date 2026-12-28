@@ -20,6 +20,11 @@
 └──────────────────────────────────────────────────────────────┘
 ```
 
+
+<a href="https://github.com/Shubhamvverma">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=3FB950&center=true&vCenter=true&width=720&lines=Full+Stack+Developer;MERN+%7C+Java+%2F+Spring+Boot+%7C+Python;MCA+Student+%40+KIET%2C+Ghaziabad;Building+REST+APIs+and+AI-powered+tools;Open+to+Full+Stack+roles+%26+internships" alt="Typing animation" />
+</a>
+
 [![GitHub](https://img.shields.io/badge/GitHub-Shubhamvverma-0d1117?style=for-the-badge&logo=github&logoColor=3fb950)](https://github.com/Shubhamvverma)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Shubhamv__verma-0d1117?style=for-the-badge&logo=leetcode&logoColor=ffa116)](https://leetcode.com/Shubhamv_verma)
 [![Email](https://img.shields.io/badge/Email-vermashubham4825%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950)](mailto:vermashubham4825@gmail.com)
@@ -73,6 +78,12 @@
 ![Shubham's GitHub stats](https://github-readme-stats.vercel.app/api?username=Shubhamvverma&show_icons=true&theme=github_dark&hide_border=true&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&bg_color=0d1117)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shubhamvverma&layout=compact&theme=github_dark&hide_border=true&title_color=3fb950&text_color=c9d1d9&bg_color=0d1117)
 
+
+![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Shubhamvverma&theme=github-compact&hide_border=true&bg_color=0d1117&color=3fb950&line=3fb950&point=ffffff&area=true&area_color=238636)
+
+![GitHub streak](https://streak-stats.demolab.com?user=Shubhamvverma&theme=dark&hide_border=true&background=0d1117&ring=3fb950&fire=3fb950&currStreakLabel=3fb950&sideLabels=c9d1d9&dates=8b949e)
+
+
 </div>
 
 ```text
@@ -81,3 +92,7 @@ shubham@github:~$ ./open-to-work
 > 100+ LeetCode problems solved · DSA practice committed daily
 > Contact: vermashubham4825@gmail.com
 ```
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=110&section=footer&animation=fadeIn" alt="Animated wave footer" width="100%" />
+</div>
