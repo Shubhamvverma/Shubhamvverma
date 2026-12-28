@@ -27,6 +27,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Shubhamvverma-0d1117?style=for-the-badge&logo=github&logoColor=3fb950)](https://github.com/Shubhamvverma)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Shubhamv__verma-0d1117?style=for-the-badge&logo=leetcode&logoColor=ffa116)](https://leetcode.com/Shubhamv_verma)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-0d1117?style=for-the-badge&logo=vercel&logoColor=3fb950)](https://shubham-portfolio-sage-delta.vercel.app)
 [![Email](https://img.shields.io/badge/Email-vermashubham4825%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950)](mailto:vermashubham4825@gmail.com)
 
 </div>
