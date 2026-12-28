@@ -84,6 +84,13 @@
 ![GitHub streak](https://streak-stats.demolab.com?user=Shubhamvverma&theme=dark&hide_border=true&background=0d1117&ring=3fb950&fire=3fb950&currStreakLabel=3fb950&sideLabels=c9d1d9&dates=8b949e)
 
 
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shubhamvverma/Shubhamvverma/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shubhamvverma/Shubhamvverma/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Shubhamvverma/Shubhamvverma/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+
 </div>
 
 ```text
